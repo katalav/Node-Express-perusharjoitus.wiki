@@ -1,4 +1,4 @@
-# Näkymientuottamuminen Express-Handlebars-kirjastolla
+# Näkymien tuottamuminen Express-Handlebars-kirjastolla
 
 Jotta palvelin osaa tuottaa Express-Handlebars-näkymät palvelin on alustettava oikeita kirjastoja. Seuraavassa koodikokoelmassa on tyypilliset palvelimen asetukset.
 
