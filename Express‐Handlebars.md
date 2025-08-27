@@ -3,7 +3,7 @@
 Jotta palvelin osaa tuottaa Express-Handlebars-näkymät palvelin on alustettava oikeita kirjastoja. Seuraavassa koodikokoelmassa on tyypilliset palvelimen asetukset.
 
 
-```
+```js
 // KIRJASTOT 
 //-----------
 
